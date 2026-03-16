@@ -1,0 +1,88 @@
+/* Import Tailwind */
+@import "tailwindcss";
+
+/* Root theme variables */
+:root {
+  --background: #0a0a0a;
+  --foreground: #eaeaea;
+  --accent-red: #8B0000;
+  --accent-gray: #444444;
+}
+
+/* Body */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  letter-spacing: 0.2px;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--accent-red);
+  margin-bottom: 0.5em;
+  letter-spacing: 0; /* tránh lỗi tách dấu */
+}
+
+/* Small headings */
+h5, h6 {
+  font-family: var(--font-body);
+  color: var(--accent-gray);
+  font-weight: 600;
+}
+
+/* Strong text */
+strong {
+  color: var(--accent-gray);
+  font-weight: 600;
+}
+
+/* Links */
+a {
+  color: var(--accent-red);
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Section dark */
+.section-dark {
+  background-color: #111;
+  color: var(--foreground);
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+/* Section highlight */
+.section-highlight {
+  background-color: var(--accent-red);
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Statistic title (fix lỗi chữ tách dấu) */
+.stat-title {
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+/* Card style */
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.25s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
